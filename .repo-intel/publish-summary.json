@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/ergodox-zmk-nrf-dongle-config",
+    "generatedAt":  "2026-06-01T06:04:54.3483942Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  23100,
+    "maps":  [
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "46e535d7784446d6d49dc4cf80c28c1bad3c5aae",
+                     "path":  ".repo-intel/branches/remote-origin/master__46e535d77844/repo-map-full.json",
+                     "bytes":  19911
+                 }
+             ]
+}
